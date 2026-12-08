@@ -7,6 +7,11 @@ public class TiicketMachine {
     private int numeroBoleto;
 
     public TiicketMachine(int money) {
+        if(money <= 0){
+            throw new IllegalArgumentException(
+                "El precio debe ser mayor que 0"
+            );
+        }
         this.price = money;
         this.balance = 0;
         this.total = 0;
@@ -39,7 +44,7 @@ public class TiicketMachine {
             System.out.println("$" + price);
             balance -= price;
             numeroBoleto ++;
-            total += balance;
+            total += price;
         }
         else{
             System.out.println("Saldo insuficiente");

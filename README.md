@@ -34,10 +34,10 @@ Personal learning repository focused on Java, object-oriented programming and so
 
 ## Learning Progress
 
-- [ ] Day 01 — Java Fundamentals, Classes and Objects
-- [ ] Day 02 — Encapsulation and Object Interaction
+- [*] Day 01 — Java Fundamentals, Classes and Objects
+- [*] Day 02 — Encapsulation and Object Interaction
 - [ ] Day 03 — Collections, Inheritance and Polymorphism
-- [ ] Day 04 — Interfaces, Exceptions and Integration
+
 
 ## Author
 

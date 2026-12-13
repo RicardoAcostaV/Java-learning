@@ -64,11 +64,31 @@
     BankAccount account = accounts.get(1001);
 
 ## Inheritance
+    Mecanismo que nos da una solucion a la duplicacion de clases, nos permite definir una clase como la extension de otra
 
 ### Superclasses and Subclasses
+    La clase de la cual otras heredan es llamada superclase y las que heredan son sublcases
+    Es posible crear jerarquias con subclases como superclases de mas subclases
+
 ### IS-A vs. HAS-A
+    IS-A(es un): Criterio de herencia, por ejemplo la superclase vehiculo <es un> subclase carro
+    HAS-A(tiene un): Criterio de composicion, por ejemplo la superclase carro <tiene un> subclase motor
+
 ### Access Modifiers
+
+    Modificador	Misma-clase	Mismo paquete	Subclase externa	Otras clases externas
+    public	        Sí	        Sí	              Sí	Sí
+    protected	    Sí	        Sí	              Sí*	No
+    Sin modificador	Sí	        Sí	              No	No
+    private	        Sí	        No	              No	No
+
+* El acceso protected desde una subclase de otro paquete tiene restricciones adicionales respecto a la referencia utilizada.
+
+Aunque exista herencia, generalmente recomiendo mantener los atributos como private y proporcionar métodos de acceso cuando sean necesarios.
+
+La herencia no debería romper la encapsulación.
 ### Constructors and super
+    La palabra resevada super es una instruccion para los constructores de las subclases, es una llamada al constructor de la superclase
 
 ## Polymorphism
 

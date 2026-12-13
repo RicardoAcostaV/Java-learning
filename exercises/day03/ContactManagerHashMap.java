@@ -12,7 +12,7 @@ public class ContactManagerHashMap{
 
     public void agregarContactoHM(int id, String nombre, String telefono){
         Contact nuevo = new Contact(nombre, id, telefono);
-        ContactsHM.put(countContact, nuevo);
+        ContactsHM.put(id, nuevo);
         countContact ++ ;
     }
     public int buscarContactoHM(int id){
@@ -26,8 +26,7 @@ public class ContactManagerHashMap{
     public void eliminarContactoHM(int id){
         
             ContactsHM.remove(id);
-            
-       
+
     }
     public Contact getContact(int key){
         return ContactsHM.get(key);
@@ -39,7 +38,7 @@ public class ContactManagerHashMap{
             System.out.println("====Contacto #" + key + "=====");
             System.out.println("ID: " + val.getId());
             System.out.println("Nombre: " + val.getNombre());
-            System.out.println("Telefono: " + val.getTelefono() + "%n");
+            System.out.println("Telefono: " + val.getTelefono());
 
 
         }

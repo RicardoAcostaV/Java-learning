@@ -87,7 +87,7 @@ public class Main{
                 case 3:
                     System.out.println("Ingresa la id del contacto a eliminar");
                     int idEliminar = input.nextInt();
-                     contactosHM.eliminarContactoHM(idEliminar);
+                    contactosHM.eliminarContactoHM(idEliminar);
               
                     break;
                 case 4:

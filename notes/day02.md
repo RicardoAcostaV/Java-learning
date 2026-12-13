@@ -43,16 +43,3 @@
     Internal method call: los metodos pueden llamar a otro desde el mismo metodo
 
     Los objetos pueden llemar a metodos usando la notacion de punto, <object.methodName(parameter-list)>
-## UML Class Diagrams
-
-## Exercises
-
-## Laboratory 02
-
-## Errors and Solutions
-
-## Conclusions
-
-## Self-assessment
-
-Score: /10

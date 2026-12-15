@@ -116,17 +116,3 @@ La herencia no debería romper la encapsulación.
 ### Abstract Classes
     Una clase abstracta es una plantilla base que no se puede instanciar directamente, es util cuando hay otras clases que heredan de ella, y se requieren metodos "generales" para mayor flexibilidad pero cada sublclase necesita su propia declaracion por Overriding
 
-
-## UML Class Diagrams
-
-## Exercises
-
-## Laboratory 03
-
-## Errors and Solutions
-
-## Conclusions
-
-## Self-assessment
-
-Score: /10

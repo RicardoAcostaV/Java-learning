@@ -20,10 +20,9 @@ A Java console application designed to practice inheritance, polymorphism, abstr
 - Encapsulation
 - Generics and collections
 
-## Class Design
+## Class Diagram
 
-Include the UML class diagram and explain the responsibilities of each class.
-
+![UML Class Diagram](design.svg)
 ## Compilation and Execution
 
 ```bash

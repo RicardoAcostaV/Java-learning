@@ -3,7 +3,7 @@ public class CommissionEmployee extends Employee{
     private double rate;
     public CommissionEmployee(int id, String name, int sales, double rate){
         super(id, name);
-        if(sales < 0 || rate < 0){
+        if(sales < 0 || !Double.isFinite(rate)|| rate < 0 || rate > 100){
             throw new IllegalArgumentException("Informacion Invalida");
         }
         this.sales = sales;

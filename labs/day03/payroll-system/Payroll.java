@@ -3,10 +3,8 @@ import java.util.ArrayList;
 
 public class Payroll{
     private final ArrayList<Employee> employees;
-    private static int employeCount;
     public Payroll(){
         employees = new ArrayList<>();
-        employeCount = 0;
     }
     public double getNominaTotal(){
         double total = 0;
@@ -15,9 +13,13 @@ public class Payroll{
         }
         return total;
     }
-    public void addEmpleado(Employee employee ){
+    public boolean  addEmpleado(Employee employee ){
+        if(employee == null || findEmpleado(employee.getId())!= null){
+            return false;
+        }
         employees.add(employee);
         employeCount ++;
+        return true;
     }
 
     public Employee findEmpleado(int id){
@@ -41,9 +43,7 @@ public class Payroll{
         return false;
 
     }
-    public int getEmployeCount(){
-        return employeCount;
-    }
+
     public ArrayList<Employee> getEmployees(){
         return new ArrayList<>(this.employees);
     }

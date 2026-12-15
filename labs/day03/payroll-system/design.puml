@@ -1,0 +1,67 @@
+@startuml
+
+title Employee Management System - Lab 03
+
+skinparam classAttributeIconSize 0
+
+abstract class Employee {
+    - id : int
+    - name : String
+    --
+    + Employee(id : int, name : String)
+    + getId() : int
+    + getName() : String
+    {abstract} + calculateSalary() : double
+}
+
+class FullTimeEmployee {
+    - baseSalary : double
+    --
+    + FullTimeEmployee(id : int, name : String, baseSalary : double)
+    + calculateSalary() : double
+}
+
+class HourlyEmployee {
+    - hours : int
+    - hourlyRate : double
+    --
+    + HourlyEmployee(id : int, name : String, hours : int, hourlyRate : double)
+    + calculateSalary() : double
+}
+
+class CommissionEmployee {
+    - sales : int
+    - rate : double
+    --
+    + CommissionEmployee(id : int, name : String, sales : int, rate : double)
+    + calculateSalary() : double
+}
+
+class Payroll {
+    - employees : ArrayList<Employee>
+    --
+    + Payroll()
+    + addEmpleado(employee : Employee) : boolean
+    + findEmpleado(id : int) : Employee
+    + removeEmpleado(id : int) : boolean
+    + getEmployeCount() : int
+    + getNominaTotal() : double
+    + getEmployees() : ArrayList<Employee>
+}
+
+class Main {
+    {static} + main(args : String[]) : void
+}
+
+Employee <|-- FullTimeEmployee
+Employee <|-- HourlyEmployee
+Employee <|-- CommissionEmployee
+
+Payroll o-- "0..*" Employee
+
+Main ..> Payroll
+Main ..> FullTimeEmployee
+Main ..> HourlyEmployee
+Main ..> CommissionEmployee
+
+@enduml
